@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.0.48](https://github.com/archestra-ai/archestra/compare/platform-v1.0.49...platform-v1.0.48) (2026-02-24)
+## [1.0.50](https://github.com/archestra-ai/archestra/compare/platform-v1.0.49...platform-v1.0.50) (2026-02-24)
 
 
 ### Features
